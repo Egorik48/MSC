@@ -10,7 +10,7 @@ GRAVITY = 1
 CAMERA_LERP = 0.12
 
 
-class Only_Person(arcade.Sprite):
+class Man_with_Guitar(arcade.Sprite):
     """Чел с гитарой"""
 
     def __init__(self, ):
@@ -92,7 +92,7 @@ class ZeroWindow(arcade.Window):
     def setup(self):
         self.player_spritelist = arcade.SpriteList()
         self.player = Hero()
-        self.people = Only_Person()
+        self.people = Man_with_Guitar()
         self.player_spritelist.append(self.player)
         self.player_spritelist.append(self.people)
 
